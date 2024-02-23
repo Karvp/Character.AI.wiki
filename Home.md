@@ -89,7 +89,7 @@ response3 = chat.next().replies
 response4 = chat.next().replies
 ```
 4. Send message with AI-generated image and receiving speech
-```
+```python
 from CharAI import *
 
 MY_TOKEN = "xxxx"
